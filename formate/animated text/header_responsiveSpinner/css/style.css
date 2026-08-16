@@ -1,0 +1,241 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.snavbar ul {
+  display: flex;
+  width: 100%;
+  height: 60px;
+  align-items: center;
+  color: rgb(234, 228, 228);
+  justify-content: space-around;
+  font-size: 1rem;
+  /* for equal font size everywhere */
+
+}
+
+li {
+  list-style-type: none;
+  padding: 1rem;
+}
+
+.snavbar a {
+  text-decoration: none;
+  color: rgb(243, 241, 241);
+}
+
+.logo-icon {
+  background-color: red;
+  flex: 3;
+
+}
+
+.snavbar-log2 {
+  margin-right: auto;
+
+}
+
+.sicon-log1 {
+  margin-left: auto;
+  /* to minimize the axis gap, we put logo1 to leave remaining space on the left side */
+
+}
+
+
+
+
+.menu {
+  background-color: green;
+  flex: 6;
+  /* justify-content: center; */
+
+}
+
+.sicon {
+  background-color: blue;
+  flex: 3;
+  /* justify-content: start; */
+
+}
+
+
+
+.show-later {
+  display: none;
+}
+
+
+
+.sidebarIconToggle {
+  width: 10px;
+  height: 10px;
+  background-color: aqua;
+  cursor: pointer;
+}
+
+/* spinner bar start*/
+.spinner-bar {
+  height: 3px;
+  width: 10px;
+  background: #fff;
+  transition: all 0.3s linear;
+}
+
+.spinner-bar.middle,
+.spinner-bar.bottom {
+  background-color: red;
+  margin-top: 3px;
+}
+
+.spinner {
+  display: none;
+}
+
+.spinner-bar.top,
+.spinner-bar.middle,
+.spinner-bar.bottom {
+  background: red;
+  width: 13px;
+  height: 3px;
+  display: block;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.spinner-bar.top {
+  margin-left: 12px;
+}
+
+.spinner-bar.bottom {
+  width: 25px;
+  height: 3px;
+  margin-top: 5px;
+
+}
+
+.spinner-bar.middle {
+  background: #fff;
+  width: 20px;
+  margin-left: 5px;
+  margin-top: 5px;
+}
+
+
+
+
+.spinner-bar.top.toggleTop {
+  transition: all 0.2s linear;
+  border: 1px solid white;
+  transform: translateY(-50%) rotate(-45deg);
+  width: 20px;
+  margin-left: 0;
+  position: relative;
+  top: 3.5px;
+}
+
+.spinner-bar.middle.toggleMdl {
+  display: none;
+}
+
+.spinner-bar.bottom.toggleBtm {
+  transition: all 0.2s linear;
+  transform: translateY(-50%) rotate(45deg);
+  background-color: red;
+  width: 20px;
+  margin-left: 0;
+  position: relative;
+  top: -3.5px;
+  border: 1px solid white;
+}
+
+/* spinner bar end */
+
+@media screen and (max-width:750px) {
+  .menu {
+    flex-wrap: wrap;
+    position: absolute;
+    top: 60px;
+    /* because height of the .snavbar ul is 60px */
+  }
+
+  .sicon-log1,
+  .sicon-log2,
+  .sicon-log3 {
+    display: none;
+  }
+
+  .snavbar-links span {
+    display: inline-block;
+    padding: 0 1rem;
+  }
+
+  .toggle-social {
+    display: block;
+  }
+
+  .show-later {
+    display: block;
+  }
+
+  ul.menu.toggleMenu {
+    animation: slide-in 0.3s ease-in-out;
+    transform: translateX(0);
+  }
+
+  ul.menu:not(.toggleMenu) {
+    transform: translateX(100%);
+    animation: slide-out 0.3s ease-in-out forwards;
+  }
+
+  /* To show the menuitems */
+  @keyframes slide-in {
+    0% {
+      transform: translateX(100%);
+    }
+
+    100% {
+      transform: translateX(0);
+    }
+  }
+
+
+  /* To hide the menuitems */
+  @keyframes slide-out {
+    0% {
+      transform: translateX(0);
+    }
+
+    100% {
+      transform: translateX(100%);
+    }
+  }
+
+
+  .spinner {
+    display: block;
+    margin-left: auto;
+    cursor: pointer;
+
+    /* as we want to leave space on the left hand side */
+  }
+
+
+  /* since we have taken flex-wrap: wrap; to ul tag that will bring into two line when screen size is 800px and when we take
+with 100% to the menulinks or snavbar-links(here), it will be in the second line */
+  .snavbar-links {
+    width: 100%;
+    background-color: aqua;
+    text-align: center;
+    display: block;
+    /* we will display on clicking on the toggle button */
+
+  }
+
+
+
+}
+
+
+

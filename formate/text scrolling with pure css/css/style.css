@@ -1,0 +1,19 @@
+.box {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        height: 1000px;
+        transform: translateX(400px);
+        transition: all 2s linear;
+        opacity: 0;
+
+
+    }
+
+
+    .box.show {
+        transform: translateX(0);
+        opacity: 1;
+
+    }

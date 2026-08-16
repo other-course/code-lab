@@ -1,0 +1,50 @@
+* {
+  margin: 0;
+  padding: 0;
+  -webkit-box-sizing: border-box;
+  box-sizing: border-box;
+}
+
+
+main {
+  width: 60%;
+  height: 500px;
+  box-shadow: 0px 0px 10px gray;
+  /* background-color: red; */
+  margin: 100px auto 0px auto;
+  position: relative;
+  overflow: hidden;
+}
+
+/* we have taken position relative in main and absolute in child so that all the images come under the shadow one after anoter */
+.slide {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  /* for smoothness */
+  transition: all 1s linear;
+}
+
+.navigation-mannual {
+  text-align: center;
+  margin-top: 10px;
+
+}
+
+.manual-btn {
+  width: 13px;
+  height: 13px;
+  border-radius: 50%;
+  display: inline-block;
+  border: 2px solid red;
+  cursor: pointer;
+}
+
+/* .manual-btn:checked main img{
+  background-color: aqua;
+} */
+
+.manual-btn:hover {
+  background-color: black;
+  color: white;
+}

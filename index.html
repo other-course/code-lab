@@ -1,0 +1,1401 @@
+<!DOCTYPE html>
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="google-site-verification" content="pe6yCZX93a7Ga18SuzGg9TlAM_iEVTw4djk23iVcUTU" />
+    <title>Code Lab</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- fontawesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <!-- to add fabicon icon, we should keep it below the fontawesome else fontawesome will not work -->
+    <link rel="icon" href="images/logo.png" type="image/png>
+<head/>
+<body class=" size-1280">
+    <!-- header 1 -->
+    <header>
+        <div class="fixed">
+            <div class="text-container">
+                    <ul class="dynamic-txt">
+                        <li><span>Get Any Website at &#8377; 999.</span></li>
+                    </ul>
+            </div>
+            <div id="discount-info-bar">
+                <div class="line">
+                </div>
+            </div>
+            <div id="top">
+                <div class="line">
+                    <div class="l-3 s-12">
+                        <a class="logo" href="" title="999moneysave"><img src="image/logo.png" alt="999moneysave"
+                                title="999moneysave" />
+                        </a>
+                    </div>
+                    <div class="l-9 s-12">
+                        <nav class="menu">
+                            <input type="checkbox" id="openSidebarMenu">
+                            <label for="openSidebarMenu" class="sidebarIconToggle">
+                                <div class="spinner top"></div>
+                                <div class="spinner middle"></div>
+                                <div class="spinner bottom"></div>
+                            </label>
+                            <div class="top-nav" id="sidebarMenu">
+                                <ul id="menu-main" class="menu chevron menu1">
+                                    <li><a href="https://999moneysave.com/">Home</a></li>
+                                    <li><a href="https://template.999moneysave.com/">Templates</a></li>
+                                    <li><a href="https://999moneysave.com/about.html">About</a></li>
+                                    <li><a href="https://999moneysave.com/contact.html">Contact</a></li>
+                                    <li><a href="https://codelab.999moneysave.com/" class="active">Code Lab</a></li>
+                                </ul>
+                            </div>
+                        </nav>
+                    </div>
+                </div>
+            </div>
+            <div id="whats-new-button">
+            </div>
+        </div>
+
+    </header>
+    <!-- header end -->
+
+    <div id="main-content" class="container-fluid">
+        <div class="row">
+            <aside id="course-menu" class="col-lg-2 col-md-3 order-md-1 side-menu-content">
+                <div class="text-uppercase h5 fw-bolder text-white mt-1 text-center p-2" onclick="mainPage()">Category
+                </div>
+                <ul class="side-menu list-unstyled text-center p-0 d-flex justify-content-around flex-column">
+                    <li>ALL</li>
+                    <li>ANIMATIONS</li>
+                    <li>IMAGE SLIDER</li>
+                    <li>HOVER EFFECT</li>
+                    <li>BUTTON</li>
+                    <li>MODAL BOX</li>
+                    <li>ACCORDION</li>
+                    <li>TABS</li>
+                    <li>HEADER</li>
+                    <li>TOGGLE BAR</li>
+                    <li>PRELOADER</li>
+                    <li>ACTIVE LINK</li>
+                    <li>SCROLL BAR</li>
+                    <li>PAGINATION</li>
+                    <li>SEARCH/FILTER BAR</li>
+                </ul>
+            </aside>
+
+            <article class="col-lg-10 col-md-9 order-md-2 order-1 bg-secondary" id="site-content">
+                <div class="site-heading">
+                    <li class="text-uppercase h5 fw-bolder text-white list-unstyled mt-1">Code-Lab</li>
+                    <div class="col-sm-5 col-sm-7 col-md-6 col-lg-6 col-12">
+                        <div class="form-outline form-white d-flex mt-1 mb-2">
+                            <input type="text" placeholder="&nbsp; Search..." id="find" onkeyup="search()" />
+                            <button type="submit" id="btn2"><i class="fa fa-search"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="questions-category">
+                    <div class="row mt-4 gallery-items">
+                        <div class="col-md-3 mb-2" data-filter="ACTIVE LINK">
+                            <div class="snippet-box product bg-primary p-2 text-center">
+                                <a href="formate/active link on menu_bar/index.html" class="snippet-view" data-id="50"
+                                    target="_blank">
+                                    <img src="images/active.png" alt="" />
+                                </a>
+
+                                <h6 class="text-center"><a href="./explanation/ags.html" target="_blank">Active Link</a>
+                                </h6>
+                                <div class="snippet m-0">
+                                    <span><i class="fa fa-eye"></i></span> <span>179</span>
+                                </div>
+                                <div class="snippet">
+                                    <a href="" class="fav-codelab"><i class="fa fa-heart"></i></a>
+                                    <span>0</span>
+                                </div>
+                                <div class="snippet">
+                                    <a href="https://www.youtube.com/watch?v=JkuiKeNS2mg"><i
+                                            class="fa fa-youtube-play"></i>
+                                    </a>
+                                    <span>0</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-3 mb-2" data-filter="SCROLL BAR">
+                            <div class="snippet-box product bg-primary p-2 text-center" id="anim">
+                                <a href="formate/text, div animation on scroll/index.html" class="snippet-view"
+                                    data-id="50" target="_blank">
+                                    <img src="images/animate on scroll.jpg" alt="" />
+                                </a>
+
+                                <h6 class="text-center"><a href="./explanation/ags.html" target="_blank">Animate On
+                                        Scroll</a>
+                                </h6>
+                                <div class="snippet m-0">
+                                    <span><i class="fa fa-eye"></i></span> <span>179</span>
+                                </div>
+                                <div class="snippet">
+                                    <a href="" class="fav-codelab"><i class="fa fa-heart"></i></a>
+                                    <span>0</span>
+                                </div>
+                                <div class="snippet">
+                                    <a href="https://www.youtube.com/watch?v=0kmFlBJIUkQ"><i
+                                            class="fa fa-youtube-play"></i>
+                                    </a>
+                                    <span>0</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-3 mb-2" data-filter="HEADER">
+                            <div class="snippet-box product bg-primary p-2 text-center">
+                                <a href="formate/header 1/index.html" class="snippet-view" data-id="50" target="_blank">
+                                    <img src="images/header1.png" alt="" />
+                                </a>
+
+                                <h6 class="text-center"><a href="./explanation/ags.html" target="_blank">Header 1</a>
+                                </h6>
+                                <div class="snippet m-0">
+                                    <span><i class="fa fa-eye"></i></span> <span>179</span>
+                                </div>
+                                <div class="snippet">
+                                    <a href="" class="fav-codelab"><i class="fa fa-heart"></i></a>
+                                    <span>0</span>
+                                </div>
+                                <div class="snippet">
+                                    <a href="https://www.youtube.com/watch?v=JkuiKeNS2mg" target="_blank"><i
+                                            class="fa fa-youtube-play"></i>
+                                    </a>
+                                    <span>0</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="col-md-3 mb-2" data-filter="HEADER">
+                            <div class="snippet-box product bg-primary p-2 text-center">
+                                <a href="formate/header_responsive/index.html" class="snippet-view" data-id="50" target="_blank">
+                                    <img src="images/responsive_image.png" alt="" />
+                                </a>
+
+                                <h6 class="text-center"><a href="./explanation/ags.html" target="_blank">Header_X</a>
+                                </h6>
+                                <div class="snippet m-0">
+                                    <span><i class="fa fa-eye"></i></span> <span>179</span>
+                                </div>
+                                <div class="snippet">
+                                    <a href="" class="fav-codelab"><i class="fa fa-heart"></i></a>
+                                    <span>0</span>
+                                </div>
+                                <div class="snippet">
+                                    <a href="https://www.youtube.com/watch?v=JkuiKeNS2mg" target="_blank"><i
+                                            class="fa fa-youtube-play"></i>
+                                    </a>
+                                    <span>0</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-3 mb-2" data-filter="HEADER">
+                            <div class="snippet-box product bg-primary p-2 text-center">
+                                <a href="formate/header_htmlCss/index.html" class="snippet-view" data-id="50" target="_blank">
+                                    <img src="images/header_html_css.png" alt="" />
+                                </a>
+
+                                <h6 class="text-center"><a href="./explanation/ags.html" target="_blank">HTML&CSS HEADER</a>
+                                </h6>
+                                <div class="snippet m-0">
+                                    <span><i class="fa fa-eye"></i></span> <span>179</span>
+                                </div>
+                                <div class="snippet">
+                                    <a href="" class="fav-codelab"><i class="fa fa-heart"></i></a>
+                                    <span>0</span>
+                                </div>
+                                <div class="snippet">
+                                    <a href="https://www.youtube.com/watch?v=JkuiKeNS2mg" target="_blank"><i
+                                            class="fa fa-youtube-play"></i>
+                                    </a>
+                                    <span>0</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-3 mb-2" data-filter="HEADER">
+                            <div class="snippet-box product bg-primary p-2 text-center">
+                                <a href="formate/header_responsiveSpinner/index.html" class="snippet-view" data-id="50" target="_blank">
+                                    <img src="images/responsive_imageSpinner.png" alt="" />
+                                </a>
+
+                                <h6 class="text-center"><a href="./explanation/ags.html" target="_blank">Header_Spinner</a>
+                                </h6>
+                                <div class="snippet m-0">
+                                    <span><i class="fa fa-eye"></i></span> <span>179</span>
+                                </div>
+                                <div class="snippet">
+                                    <a href="" class="fav-codelab"><i class="fa fa-heart"></i></a>
+                                    <span>0</span>
+                                </div>
+                                <div class="snippet">
+                                    <a href="https://www.youtube.com/watch?v=JkuiKeNS2mg" target="_blank"><i
+                                            class="fa fa-youtube-play"></i>
+                                    </a>
+                                    <span>0</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-3 mb-2" data-filter="HEADER">
+                            <div class="snippet-box product bg-primary p-2 text-center">
+                                <a href="formate/header 2/index.html" class="snippet-view" data-id="50" target="_blank">
+                                    <img src="images/header2.png" alt="" />
+                                </a>
+
+                                <h6 class="text-center"><a href="./explanation/ags.html" target="_blank">Header 2 with
+                                        fab icon</a>
+                                </h6>
+                                <div class="snippet m-0">
+                                    <span><i class="fa fa-eye"></i></span> <span>179</span>
+                                </div>
+                                <div class="snippet">
+                                    <a href="" class="fav-codelab"><i class="fa fa-heart"></i></a>
+                                    <span>0</span>
+                                </div>
+                                <div class="snippet">
+                                    <a href="https://www.youtube.com/watch?v=JkuiKeNS2mg" target="_blank"><i
+                                            class="fa fa-youtube-play"></i>
+                                    </a>
+                                    <span>0</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-3 mb-2" data-filter="PAGINATION">
+                            <div class="snippet-box product bg-primary p-2 text-center">
+                                <a href="formate/pagination1/index.html" class="snippet-view" data-id="50" target="_blank">
+                                    <img src="images/pagination.png" alt="" />
+                                </a>
+
+                                <h6 class="text-center"><a href="./explanation/ags.html" target="_blank">Pagination</a>
+                                </h6>
+                                <div class="snippet m-0">
+                                    <span><i class="fa fa-eye"></i></span> <span>179</span>
+                                </div>
+                                <div class="snippet">
+                                    <a href="" class="fav-codelab"><i class="fa fa-heart"></i></a>
+                                    <span>0</span>
+                                </div>
+                                <div class="snippet">
+                                    <a href="https://www.youtube.com/watch?v=JkuiKeNS2mg" target="_blank"><i
+                                            class="fa fa-youtube-play"></i>
+                                    </a>
+                                    <span>0</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-3 mb-2" data-filter="HEADER">
+                            <div class="snippet-box product bg-primary p-2 text-center">
+                                <a href="formate/header 3/index.html" class="snippet-view" data-id="50" target="_blank">
+                                    <img src="images/header3.png" alt="" />
+                                </a>
+
+                                <h6 class="text-center"><a href="./explanation/ags.html" target="_blank">Header 3</a>
+                                </h6>
+                                <div class="snippet m-0">
+                                    <span><i class="fa fa-eye"></i></span> <span>179</span>
+                                </div>
+                                <div class="snippet">
+                                    <a href="" class="fav-codelab"><i class="fa fa-heart"></i></a>
+                                    <span>0</span>
+                                </div>
+                                <div class="snippet">
+                                    <a href="https://www.youtube.com/watch?v=JkuiKeNS2mg" target="_blank"><i
+                                            class="fa fa-youtube-play"></i>
+                                    </a>
+                                    <span>0</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="col-md-3 mb-2" data-filter="TOGGLE BAR">
+                            <div class="snippet-box product bg-primary p-2 text-center">
+                                <a href="formate/sidebarToggle/index.html" class="snippet-view" data-id="50"
+                                    target="_blank">
+                                    <img src="images/toggle_bar.png" alt="" />
+                                </a>
+
+                                <h6 class="text-center"><a href="./explanation/ags.html" target="_blank">Toggle_bar</a>
+                                </h6>
+                                <div class="snippet m-0">
+                                    <span><i class="fa fa-eye"></i></span> <span>179</span>
+                                </div>
+                                <div class="snippet">
+                                    <a href="" class="fav-codelab"><i class="fa fa-heart"></i></a>
+                                    <span>0</span>
+                                </div>
+                                <div class="snippet">
+                                    <a href="https://www.youtube.com/watch?v=JkuiKeNS2mg" target="_blank"><i
+                                            class="fa fa-youtube-play"></i>
+                                    </a>
+                                    <span>0</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-3 mb-2" data-filter="TOGGLE BAR">
+                            <div class="snippet-box product bg-primary p-2 text-center">
+                                <a href="formate/sidebar_1/index.html" class="snippet-view" data-id="50"
+                                    target="_blank">
+                                    <img src="images/sidebar_3.png" alt="" />
+                                </a>
+
+                                <h6 class="text-center"><a href="./explanation/ags.html" target="_blank">Side Bar</a>
+                                </h6>
+                                <div class="snippet m-0">
+                                    <span><i class="fa fa-eye"></i></span> <span>179</span>
+                                </div>
+                                <div class="snippet">
+                                    <a href="" class="fav-codelab"><i class="fa fa-heart"></i></a>
+                                    <span>0</span>
+                                </div>
+                                <div class="snippet">
+                                    <a href="https://www.youtube.com/watch?v=JkuiKeNS2mg" target="_blank"><i
+                                            class="fa fa-youtube-play"></i>
+                                    </a>
+                                    <span>0</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-3 mb-2" data-filter="TOGGLE BAR">
+                            <div class="snippet-box product bg-primary p-2 text-center">
+                                <a href="formate/sidebar_2/index.html" class="snippet-view" data-id="50"
+                                    target="_blank">
+                                    <img src="images/sidebar_1.png" alt="" />
+                                </a>
+
+                                <h6 class="text-center"><a href="./explanation/ags.html" target="_blank">Toggle_bar</a>
+                                </h6>
+                                <div class="snippet m-0">
+                                    <span><i class="fa fa-eye"></i></span> <span>179</span>
+                                </div>
+                                <div class="snippet">
+                                    <a href="" class="fav-codelab"><i class="fa fa-heart"></i></a>
+                                    <span>0</span>
+                                </div>
+                                <div class="snippet">
+                                    <a href="https://www.youtube.com/watch?v=JkuiKeNS2mg" target="_blank"><i
+                                            class="fa fa-youtube-play"></i>
+                                    </a>
+                                    <span>0</span>
+                                </div>
+                            </div>
+                        </div>
+                         <div class="col-md-3 mb-2" data-filter="TOGGLE BAR">
+                            <div class="snippet-box product bg-primary p-2 text-center">
+                                <a href="formate/header_js/index.html" class="snippet-view" data-id="50"
+                                    target="_blank">
+                                    <img src="images/sidebar_2.png" alt="" />
+                                </a>
+
+                                <h6 class="text-center"><a href="./explanation/ags.html" target="_blank">Toggle_bar</a>
+                                </h6>
+                                <div class="snippet m-0">
+                                    <span><i class="fa fa-eye"></i></span> <span>179</span>
+                                </div>
+                                <div class="snippet">
+                                    <a href="" class="fav-codelab"><i class="fa fa-heart"></i></a>
+                                    <span>0</span>
+                                </div>
+                                <div class="snippet">
+                                    <a href="https://www.youtube.com/watch?v=JkuiKeNS2mg" target="_blank"><i
+                                            class="fa fa-youtube-play"></i>
+                                    </a>
+                                    <span>0</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="col-md-3 mb-2" data-filter="ANIMATIONS">
+                            <div class="snippet-box product bg-primary p-2 text-center">
+                                <a href="formate/equal_height_diff_content/index.html" class="snippet-view" data-id="50"
+                                    target="_blank">
+                                    <img src="images/equal_column2.png" alt="" />
+                                </a>
+                                <h6 class="text-center"><a href="#" target="_blank">equal height different content</a>
+                                </h6>
+                                <div class="snippet m-0">
+                                    <span><i class="fa fa-eye"></i></span> <span>179</span>
+                                </div>
+                                <div class="snippet">
+                                    <a href="" class="fav-codelab"><i class="fa fa-heart"></i></a>
+                                    <span>0</span>
+                                </div>
+                                <div class="snippet">
+                                    <a href=""><i class="fa fa-youtube-play"></i>
+                                    </a>
+                                    <span>0</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-3 mb-2" data-filter="ANIMATIONS">
+                            <div class="snippet-box product bg-primary p-2 text-center">
+                                <a href="formate/animated-gradient-shadow/index.html" class="snippet-view" data-id="50"
+                                    target="_blank">
+                                    <img src="images/css-animated-gradient-shadow.png" alt="" />
+                                </a>
+                                <h6 class="text-center"><a href="#" target="_blank">css-animated-gradient-shadow</a>
+                                </h6>
+                                <div class="snippet m-0">
+                                    <span><i class="fa fa-eye"></i></span> <span>179</span>
+                                </div>
+                                <div class="snippet">
+                                    <a href="" class="fav-codelab"><i class="fa fa-heart"></i></a>
+                                    <span>0</span>
+                                </div>
+                                <div class="snippet">
+                                    <a href=""><i class="fa fa-youtube-play"></i>
+                                    </a>
+                                    <span>0</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                         <div class="col-md-3 mb-2" data-filter="ANIMATIONS">
+                            <div class="snippet-box product bg-primary p-2 text-center">
+                                <a href="formate/animated text/index.html" class="snippet-view" data-id="50"
+                                    target="_blank">
+                                    <img src="images/animated_text.png" alt="" />
+                                </a>
+                                <h6 class="text-center"><a href="#" target="_blank">css-animated-text</a>
+                                </h6>
+                                <div class="snippet m-0">
+                                    <span><i class="fa fa-eye"></i></span> <span>179</span>
+                                </div>
+                                <div class="snippet">
+                                    <a href="" class="fav-codelab"><i class="fa fa-heart"></i></a>
+                                    <span>0</span>
+                                </div>
+                                <div class="snippet">
+                                    <a href=""><i class="fa fa-youtube-play"></i>
+                                    </a>
+                                    <span>0</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                         <div class="col-md-3 mb-2" data-filter="ANIMATIONS">
+                            <div class="snippet-box product bg-primary p-2 text-center">
+                                <a href="formate/animated_text2/index.html" class="snippet-view" data-id="50"
+                                    target="_blank">
+                                    <img src="images/animated_text2.png" alt="" />
+                                </a>
+                                <h6 class="text-center"><a href="#" target="_blank">css-animated-text2</a>
+                                </h6>
+                                <div class="snippet m-0">
+                                    <span><i class="fa fa-eye"></i></span> <span>179</span>
+                                </div>
+                                <div class="snippet">
+                                    <a href="" class="fav-codelab"><i class="fa fa-heart"></i></a>
+                                    <span>0</span>
+                                </div>
+                                <div class="snippet">
+                                    <a href=""><i class="fa fa-youtube-play"></i>
+                                    </a>
+                                    <span>0</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                         <div class="col-md-3 mb-2" data-filter="ANIMATIONS">
+                            <div class="snippet-box product bg-primary p-2 text-center">
+                                <a href="formate/curved_div/index.html" class="snippet-view" data-id="50"
+                                    target="_blank">
+                                    <img src="images/curved_div.png" alt="" />
+                                </a>
+                                <h6 class="text-center"><a href="#" target="_blank">curved_div</a>
+                                </h6>
+                                <div class="snippet m-0">
+                                    <span><i class="fa fa-eye"></i></span> <span>179</span>
+                                </div>
+                                <div class="snippet">
+                                    <a href="" class="fav-codelab"><i class="fa fa-heart"></i></a>
+                                    <span>0</span>
+                                </div>
+                                <div class="snippet">
+                                    <a href=""><i class="fa fa-youtube-play"></i>
+                                    </a>
+                                    <span>0</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="col-md-3 mb-2" data-filter="ANIMATIONS">
+                            <div class="snippet-box product bg-primary p-2 text-center">
+                                <a href="formate/eual_column/index.html" class="snippet-view" data-id="50"
+                                    target="_blank">
+                                    <img src="images/eual_column.png" alt="" />
+                                </a>
+                                <h6 class="text-center"><a href="#" target="_blank">equal column</a>
+                                </h6>
+                                <div class="snippet m-0">
+                                    <span><i class="fa fa-eye"></i></span> <span>179</span>
+                                </div>
+                                <div class="snippet">
+                                    <a href="" class="fav-codelab"><i class="fa fa-heart"></i></a>
+                                    <span>0</span>
+                                </div>
+                                <div class="snippet">
+                                    <a href=""><i class="fa fa-youtube-play"></i>
+                                    </a>
+                                    <span>0</span>
+                                </div>
+                            </div>
+                        </div>
+
+
+
+                        <div class="col-md-3 mb-2" data-filter="BUTTON">
+                            <div class="snippet-box product bg-primary p-2 text-center">
+                                <a href="formate/active on button we click/index.html" class="snippet-view" data-id="50"
+                                    target="_blank">
+                                    <img src="images/active2.png" alt="" />
+                                </a>
+
+                                <h6 class="text-center"><a href="./explanation/ags.html" target="_blank">Active On
+                                        Button We Click</a>
+                                </h6>
+                                <div class="snippet m-0">
+                                    <span><i class="fa fa-eye"></i></span> <span>179</span>
+                                </div>
+                                <div class="snippet">
+                                    <a href="" class="fav-codelab"><i class="fa fa-heart"></i></a>
+                                    <span>0</span>
+                                </div>
+                                <div class="snippet">
+                                    <a href=""><i class="fa fa-youtube-play"></i>
+                                    </a>
+                                    <span>0</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-3 mb-2" data-filter="">
+                            <div class="snippet-box product bg-primary p-2 text-center">
+                                <a href="formate/image filtering with js/index.html" class="snippet-view" data-id="50"
+                                    target="_blank">
+                                    <img src="images/filter.png" alt="" />
+                                </a>
+
+                                <h6 class="text-center"><a href="formate/image filtering with js/index.html"
+                                        target="_blank">Search Bar to filter image</a>
+                                </h6>
+                                <div class="snippet m-0">
+                                    <span><i class="fa fa-eye"></i></span> <span>179</span>
+                                </div>
+                                <div class="snippet">
+                                    <a href="" class="fav-codelab"><i class="fa fa-heart"></i></a>
+                                    <span>0</span>
+                                </div>
+                                <div class="snippet">
+                                    <a href=""><i class="fa fa-youtube-play"></i>
+                                    </a>
+                                    <span>0</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-3 mb-2" data-filter="IMAGE SLIDER">
+                            <div class="snippet-box product bg-primary p-2 text-center">
+                                <a href="formate/slider/index.html" class="snippet-view" data-id="50" target="_blank">
+                                    <img src="images/javascript-image-slider.jpg" alt="" />
+                                </a>
+
+                                <h6 class="text-center"><a href="./explanation/ags.html" target="_blank">Simple
+                                        Slider</a>
+                                </h6>
+                                <div class="snippet m-0">
+                                    <span><i class="fa fa-eye"></i></span> <span>179</span>
+                                </div>
+                                <div class="snippet">
+                                    <a href="" class="fav-codelab"><i class="fa fa-heart"></i></a>
+                                    <span>0</span>
+                                </div>
+                                <div class="snippet">
+                                    <a href=""><i class="fa fa-youtube-play"></i>
+                                    </a>
+                                    <span>0</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-3 mb-2" data-filter="IMAGE SLIDER">
+                            <div class="snippet-box product bg-primary p-2 text-center">
+                                <a href="formate/carasoul_1/index.html" class="snippet-view" data-id="50" target="_blank">
+                                    <img src="images/carasoul_1.png" alt="" />
+                                </a>
+
+                                <h6 class="text-center"><a href="./explanation/ags.html" target="_blank">
+                                        Zoom Effect Slider</a>
+                                </h6>
+                                <div class="snippet m-0">
+                                    <span><i class="fa fa-eye"></i></span> <span>179</span>
+                                </div>
+                                <div class="snippet">
+                                    <a href="" class="fav-codelab"><i class="fa fa-heart"></i></a>
+                                    <span>0</span>
+                                </div>
+                                <div class="snippet">
+                                    <a href=""><i class="fa fa-youtube-play"></i>
+                                    </a>
+                                    <span>0</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-3 mb-2" data-filter="HEADER">
+                            <div class="snippet-box product bg-primary p-2 text-center">
+                                <a href="formate/sticky header/index.html" class="snippet-view" data-id="50"
+                                    target="_blank">
+                                    <img src="images/javascript-sticky-header.png" alt="" />
+                                </a>
+
+                                <h6 class="text-center"><a href="./explanation/ags.html" target="_blank">Sticky
+                                        Header</a>
+                                </h6>
+                                <div class="snippet m-0">
+                                    <span><i class="fa fa-eye"></i></span> <span>179</span>
+                                </div>
+                                <div class="snippet">
+                                    <a href="" class="fav-codelab"><i class="fa fa-heart"></i></a>
+                                    <span>0</span>
+                                </div>
+                                <div class="snippet">
+                                    <a href=""><i class="fa fa-youtube-play"></i>
+                                    </a>
+                                    <span>0</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-3 mb-2" data-filter="SCROLL BAR">
+                            <div class="snippet-box product bg-primary p-2 text-center">
+                                <a href="formate/confirm box/index.html" class="snippet-view" data-id="50"
+                                    target="_blank">
+                                    <img src="images/javascript-confirm-box.png" alt="" />
+                                </a>
+
+                                <h6 class="text-center"><a href="./explanation/ags.html" target="_blank">confirm box</a>
+                                </h6>
+                                <div class="snippet m-0">
+                                    <span><i class="fa fa-eye"></i></span> <span>179</span>
+                                </div>
+                                <div class="snippet">
+                                    <a href="" class="fav-codelab"><i class="fa fa-heart"></i></a>
+                                    <span>0</span>
+                                </div>
+                                <div class="snippet">
+                                    <a href=""><i class="fa fa-youtube-play"></i>
+                                    </a>
+                                    <span>0</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-3 mb-2" data-filter="SCROLL BAR">
+                            <div class="snippet-box product bg-primary p-2 text-center">
+                                <a href="formate/scroll to top/index.html" class="snippet-view" data-id="50"
+                                    target="_blank">
+                                    <img src="images/javascript-scroll-to-top.png" alt="" />
+                                </a>
+
+                                <h6 class="text-center"><a href="./explanation/ags.html" target="_blank">scroll to
+                                        top</a>
+                                </h6>
+                                <div class="snippet m-0">
+                                    <span><i class="fa fa-eye"></i></span> <span>179</span>
+                                </div>
+                                <div class="snippet">
+                                    <a href="" class="fav-codelab"><i class="fa fa-heart"></i></a>
+                                    <span>0</span>
+                                </div>
+                                <div class="snippet">
+                                    <a href=""><i class="fa fa-youtube-play"></i>
+                                    </a>
+                                    <span>0</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-3 mb-2" data-filter="TABS">
+                            <div class="snippet-box product bg-primary p-2 text-center">
+                                <a href="formate/tab/index.html" class="snippet-view" data-id="50" target="_blank">
+                                    <img src="images/javascript-tabs.png" alt="" />
+                                </a>
+
+                                <h6 class="text-center"><a href="./explanation/ags.html" target="_blank">tabs</a>
+                                </h6>
+                                <div class="snippet m-0">
+                                    <span><i class="fa fa-eye"></i></span> <span>179</span>
+                                </div>
+                                <div class="snippet">
+                                    <a href="" class="fav-codelab"><i class="fa fa-heart"></i></a>
+                                    <span>0</span>
+                                </div>
+                                <div class="snippet">
+                                    <a href=""><i class="fa fa-youtube-play"></i>
+                                    </a>
+                                    <span>0</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-3 mb-2" data-filter="ACCORDION">
+                            <div class="snippet-box product bg-primary p-2 text-center">
+                                <a href="formate/accordion/index.html" class="snippet-view" data-id="50"
+                                    target="_blank">
+                                    <img src="images/javascript-accordion.png" alt="" />
+                                </a>
+
+                                <h6 class="text-center"><a href="./explanation/ags.html" target="_blank">accordion</a>
+                                </h6>
+                                <div class="snippet m-0">
+                                    <span><i class="fa fa-eye"></i></span> <span>179</span>
+                                </div>
+                                <div class="snippet">
+                                    <a href="" class="fav-codelab"><i class="fa fa-heart"></i></a>
+                                    <span>0</span>
+                                </div>
+                                <div class="snippet">
+                                    <a href=""><i class="fa fa-youtube-play"></i>
+                                    </a>
+                                    <span>0</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-3 mb-2" data-filter="HOVER EFFECT">
+                            <div class="snippet-box product bg-primary p-2 text-center">
+                                <a href="formate/image hover1/index.html" class="snippet-view" data-id="50"
+                                    target="_blank">
+                                    <img src="images/hover1.jpg" alt="" />
+                                </a>
+
+                                <h6 class="text-center"><a href="./explanation/ags.html" target="_blank">Image
+                                        hover1</a>
+                                </h6>
+                                <div class="snippet m-0">
+                                    <span><i class="fa fa-eye"></i></span> <span>179</span>
+                                </div>
+                                <div class="snippet">
+                                    <a href="" class="fav-codelab"><i class="fa fa-heart"></i></a>
+                                    <span>0</span>
+                                </div>
+                                <div class="snippet">
+                                    <a href=""><i class="fa fa-youtube-play"></i>
+                                    </a>
+                                    <span>0</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="col-md-3 mb-2" data-filter="HOVER EFFECT">
+                            <div class="snippet-box product bg-primary p-2 text-center">
+                                <a href="formate/image hover10/index.html" class="snippet-view" data-id="50"
+                                    target="_blank">
+                                    <img src="images/hover_front_back.png" alt="image_hover" />
+                                </a>
+
+                                <h6 class="text-center"><a href="" target="_blank">Flex Image
+                                        hover</a>
+                                </h6>
+                                <div class="snippet m-0">
+                                    <span><i class="fa fa-eye"></i></span> <span>179</span>
+                                </div>
+                                <div class="snippet">
+                                    <a href="" class="fav-codelab"><i class="fa fa-heart"></i></a>
+                                    <span>0</span>
+                                </div>
+                                <div class="snippet">
+                                    <a href=""><i class="fa fa-youtube-play"></i>
+                                    </a>
+                                    <span>0</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-3 mb-2" data-filter="HOVER EFFECT">
+                            <div class="snippet-box product bg-primary p-2 text-center">
+                                <a href="formate/image hover2/index.html" class="snippet-view" data-id="50"
+                                    target="_blank">
+                                    <img src="images/hover2.jpg" alt="" />
+                                </a>
+
+                                <h6 class="text-center"><a href="./explanation/ags.html" target="_blank">Image
+                                        hover2</a>
+                                </h6>
+                                <div class="snippet m-0">
+                                    <span><i class="fa fa-eye"></i></span> <span>179</span>
+                                </div>
+                                <div class="snippet">
+                                    <a href="" class="fav-codelab"><i class="fa fa-heart"></i></a>
+                                    <span>0</span>
+                                </div>
+                                <div class="snippet">
+                                    <a href=""><i class="fa fa-youtube-play"></i>
+                                    </a>
+                                    <span>0</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-3 mb-2" data-filter="HOVER EFFECT">
+                            <div class="snippet-box product bg-primary p-2 text-center">
+                                <a href="formate/image hover5/index.html" class="snippet-view" data-id="50"
+                                    target="_blank">
+                                    <img src="images/hover3.jpg" alt="" />
+                                </a>
+
+                                <h6 class="text-center"><a href="./explanation/ags.html" target="_blank">Image hover
+                                        3</a>
+                                </h6>
+                                <div class="snippet m-0">
+                                    <span><i class="fa fa-eye"></i></span> <span>179</span>
+                                </div>
+                                <div class="snippet">
+                                    <a href="" class="fav-codelab"><i class="fa fa-heart"></i></a>
+                                    <span>0</span>
+                                </div>
+                                <div class="snippet">
+                                    <a href=""><i class="fa fa-youtube-play"></i>
+                                    </a>
+                                    <span>0</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-3 mb-2" data-filter="HOVER EFFECT">
+                            <div class="snippet-box product bg-primary p-2 text-center">
+                                <a href="formate/image hover4/index.html" class="snippet-view" data-id="50"
+                                    target="_blank">
+                                    <img src="images/hover4.jpg" alt="" />
+                                </a>
+
+                                <h6 class="text-center"><a href="./explanation/ags.html" target="_blank">Image hover
+                                        4</a>
+                                </h6>
+                                <div class="snippet m-0">
+                                    <span><i class="fa fa-eye"></i></span> <span>179</span>
+                                </div>
+                                <div class="snippet">
+                                    <a href="" class="fav-codelab"><i class="fa fa-heart"></i></a>
+                                    <span>0</span>
+                                </div>
+                                <div class="snippet">
+                                    <a href=""><i class="fa fa-youtube-play"></i>
+                                    </a>
+                                    <span>0</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-3 mb-2" data-filter="HOVER EFFECT">
+                            <div class="snippet-box product bg-primary p-2 text-center">
+                                <a href="formate/image hover3/index.html" class="snippet-view" data-id="50"
+                                    target="_blank">
+                                    <img src="images/hover5.jpg" alt="" />
+                                </a>
+
+                                <h6 class="text-center"><a href="./explanation/ags.html" target="_blank">Image hover
+                                        5</a>
+                                </h6>
+                                <div class="snippet m-0">
+                                    <span><i class="fa fa-eye"></i></span> <span>179</span>
+                                </div>
+                                <div class="snippet">
+                                    <a href="" class="fav-codelab"><i class="fa fa-heart"></i></a>
+                                    <span>0</span>
+                                </div>
+                                <div class="snippet">
+                                    <a href=""><i class="fa fa-youtube-play"></i>
+                                    </a>
+                                    <span>0</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-3 mb-2" data-filter="HOVER EFFECT">
+                            <div class="snippet-box product bg-primary p-2 text-center">
+                                <a href="formate/image hover8/index.html" class="snippet-view" data-id="50"
+                                    target="_blank">
+                                    <img src="images/hover6.jpg" alt="" />
+                                </a>
+
+                                <h6 class="text-center"><a href="./explanation/ags.html" target="_blank">Image hover
+                                        6</a>
+                                </h6>
+                                <div class="snippet m-0">
+                                    <span><i class="fa fa-eye"></i></span> <span>179</span>
+                                </div>
+                                <div class="snippet">
+                                    <a href="" class="fav-codelab"><i class="fa fa-heart"></i></a>
+                                    <span>0</span>
+                                </div>
+                                <div class="snippet">
+                                    <a href=""><i class="fa fa-youtube-play"></i>
+                                    </a>
+                                    <span>0</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-3 mb-2" data-filter="HOVER EFFECT">
+                            <div class="snippet-box product bg-primary p-2 text-center">
+                                <a href="formate/image hover6/" class="snippet-view" data-id="50" target="_blank">
+                                    <img src="images/hover7.jpg" alt="" />
+                                </a>
+
+                                <h6 class="text-center"><a href="./explanation/ags.html" target="_blank">Image hover
+                                        7</a>
+                                </h6>
+                                <div class="snippet m-0">
+                                    <span><i class="fa fa-eye"></i></span> <span>179</span>
+                                </div>
+                                <div class="snippet">
+                                    <a href="" class="fav-codelab"><i class="fa fa-heart"></i></a>
+                                    <span>0</span>
+                                </div>
+                                <div class="snippet">
+                                    <a href=""><i class="fa fa-youtube-play"></i>
+                                    </a>
+                                    <span>0</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-3 mb-2" data-filter="BUTTON">
+                            <div class="snippet-box product bg-primary p-2 text-center">
+                                <a href="formate/stylish button/index.html" class="snippet-view" data-id="50"
+                                    target="_blank">
+                                    <img src="images/button.png" alt="" />
+                                </a>
+
+                                <h6 class="text-center"><a href="./explanation/ags.html" target="_blank">Stylish
+                                        Button</a>
+                                </h6>
+                                <div class="snippet m-0">
+                                    <span><i class="fa fa-eye"></i></span> <span>179</span>
+                                </div>
+                                <div class="snippet">
+                                    <a href="" class="fav-codelab"><i class="fa fa-heart"></i></a>
+                                    <span>0</span>
+                                </div>
+                                <div class="snippet">
+                                    <a href=""><i class="fa fa-youtube-play"></i>
+                                    </a>
+                                    <span>0</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-3 mb-2" data-filter="PRELOADER">
+                            <div class="snippet-box product bg-primary p-2 text-center">
+                                <a href="formate/stylish button/index.html" class="snippet-view" data-id="50"
+                                    target="_blank">
+                                    <img src="images/preloader.png" alt="" />
+                                </a>
+
+                                <h6 class="text-center"><a href="./explanation/ags.html" target="_blank">How to add
+                                        preloader</a>
+                                </h6>
+                                <div class="snippet m-0">
+                                    <span><i class="fa fa-eye"></i></span> <span>179</span>
+                                </div>
+                                <div class="snippet">
+                                    <a href="" class="fav-codelab"><i class="fa fa-heart"></i></a>
+                                    <span>0</span>
+                                </div>
+                                <div class="snippet">
+                                    <a href=""><i class="fa fa-youtube-play"></i>
+                                    </a>
+                                    <span>0</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-3 mb-2" data-filter="IMAGE SLIDER">
+                            <div class="snippet-box product bg-primary p-2 text-center">
+                                <a href="formate/slider1/index.html" class="snippet-view" data-id="50" target="_blank">
+                                    <img src="images/slider1.png" alt="" />
+                                </a>
+
+                                <h6 class="text-center"><a href="./explanation/ags.html" target="_blank">slider with
+                                        html & css</a>
+                                </h6>
+                                <div class="snippet m-0">
+                                    <span><i class="fa fa-eye"></i></span> <span>179</span>
+                                </div>
+                                <div class="snippet">
+                                    <a href="" class="fav-codelab"><i class="fa fa-heart"></i></a>
+                                    <span>0</span>
+                                </div>
+                                <div class="snippet">
+                                    <a href=""><i class="fa fa-youtube-play"></i>
+                                    </a>
+                                    <span>0</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-3 mb-2" data-filter="IMAGE SLIDER">
+                            <div class="snippet-box product bg-primary p-2 text-center">
+                                <a href="formate/slider2/index.html" class="snippet-view" data-id="50" target="_blank">
+                                    <img src="images/slider2.png" alt="" />
+                                </a>
+
+                                <h6 class="text-center"><a href="./explanation/ags.html" target="_blank">auto & manual
+                                        slider with css</a>
+                                </h6>
+                                <div class="snippet m-0">
+
+                                    <a href="https://youtu.be/Ts_sxSKGlsE"><i class="fa fa-youtube-play"></i>
+                                    </a>
+                                    <span>100</span>
+                                </div>
+                                <div class="snippet">
+                                    <a href="https://youtu.be/McPdzhLRzCg"><i class="fa fa-youtube-play"></i>
+                                    </a>
+                                    <span>580</span>
+                                </div>
+                                <div class="snippet">
+                                    <a href="https://www.youtube.com/watch?v=xVaW-e_eOPs"><i
+                                            class="fa fa-youtube-play"></i>
+                                    </a>
+                                    <span>325</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-3 mb-2" data-filter="IMAGE SLIDER">
+                            <div class="snippet-box product bg-primary p-2 text-center">
+                                <a href="formate/slider3/index.html" class="snippet-view" data-id="50" target="_blank">
+                                    <img src="images/slider3.png" alt="" />
+                                </a>
+
+                                <h6 class="text-center"><a href="./explanation/ags.html" target="_blank">slider with
+                                        control</a>
+                                </h6>
+                                <div class="snippet m-0">
+                                    <span><i class="fa fa-eye"></i></span> <span>179</span>
+                                </div>
+                                <div class="snippet">
+                                    <a href="" class="fav-codelab"><i class="fa fa-heart"></i></a>
+                                    <span>0</span>
+                                </div>
+                                <div class="snippet">
+                                    <a href=""><i class="fa fa-youtube-play"></i>
+                                    </a>
+                                    <span>0</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-3 mb-2" data-filter="IMAGE SLIDER">
+                            <div class="snippet-box product bg-primary p-2 text-center">
+                                <a href="formate/slider4/index.html" class="snippet-view" data-id="50" target="_blank">
+                                    <img src="images/slider4.png" alt="" />
+                                </a>
+
+                                <h6 class="text-center"><a href="./explanation/ags.html" target="_blank">manual & auto
+                                        control with js</a>
+                                </h6>
+                                <div class="snippet m-0">
+                                    <span><i class="fa fa-eye"></i></span> <span>179</span>
+                                </div>
+                                <div class="snippet">
+                                    <a href="" class="fav-codelab"><i class="fa fa-heart"></i></a>
+                                    <span>0</span>
+                                </div>
+                                <div class="snippet">
+                                    <a href=""><i class="fa fa-youtube-play"></i>
+                                    </a>
+                                    <span>0</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-3 mb-2" data-filter="IMAGE SLIDER">
+                            <div class="snippet-box product bg-primary p-2 text-center">
+                                <a href="formate/slider5/index.html" class="snippet-view" data-id="50" target="_blank">
+                                    <img src="images/slider5.png" alt="" />
+                                </a>
+
+                                <h6 class="text-center"><a href="./explanation/ags.html" target="_blank">background
+                                        Image slider with css</a>
+                                </h6>
+                                <div class="snippet m-0">
+                                    <span><i class="fa fa-eye"></i></span> <span>179</span>
+                                </div>
+                                <div class="snippet">
+                                    <a href="" class="fav-codelab"><i class="fa fa-heart"></i></a>
+                                    <span>0</span>
+                                </div>
+                                <div class="snippet">
+                                    <a href=""><i class="fa fa-youtube-play"></i>
+                                    </a>
+                                    <span>0</span>
+                                </div>
+                            </div>
+                        </div>
+                         <div class="col-md-3 mb-2" data-filter="IMAGE SLIDER">
+                            <div class="snippet-box product bg-primary p-2 text-center">
+                                <a href="formate/wrapped_content1/index.html" class="snippet-view" data-id="50" target="_blank">
+                                    <img src="images/wrapped_image2.png" alt="" />
+                                </a>
+
+                                <h6 class="text-center"><a href="./explanation/ags.html" target="_blank">Wrapped Content
+                                    </a>
+                                </h6>
+                                <div class="snippet m-0">
+                                    <span><i class="fa fa-eye"></i></span> <span>179</span>
+                                </div>
+                                <div class="snippet">
+                                    <a href="" class="fav-codelab"><i class="fa fa-heart"></i></a>
+                                    <span>0</span>
+                                </div>
+                                <div class="snippet">
+                                    <a href=""><i class="fa fa-youtube-play"></i>
+                                    </a>
+                                    <span>0</span>
+                                </div>
+                            </div>
+                        </div>
+                         <div class="col-md-3 mb-2" data-filter="IMAGE SLIDER">
+                            <div class="snippet-box product bg-primary p-2 text-center">
+                                <a href="formate/wrapped_content2/index.html" class="snippet-view" data-id="50" target="_blank">
+                                    <img src="images/wrapped_image1.png" alt="" />
+                                </a>
+
+                                <h6 class="text-center"><a href="./explanation/ags.html" target="_blank">Wrapped Content
+                                    </a>
+                                </h6>
+                                <div class="snippet m-0">
+                                    <span><i class="fa fa-eye"></i></span> <span>179</span>
+                                </div>
+                                <div class="snippet">
+                                    <a href="" class="fav-codelab"><i class="fa fa-heart"></i></a>
+                                    <span>0</span>
+                                </div>
+                                <div class="snippet">
+                                    <a href=""><i class="fa fa-youtube-play"></i>
+                                    </a>
+                                    <span>0</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="col-md-3 mb-2" data-filter="IMAGE SLIDER">
+                            <div class="snippet-box product bg-primary p-2 text-center">
+                                <a href="formate/web_worker/index.html" class="snippet-view" data-id="50" target="_blank">
+                                    <img src="images/web_worker.png" alt="" />
+                                </a>
+
+                                <h6 class="text-center"><a href="./explanation/ags.html" target="_blank">Web_Worker
+                                    </a>
+                                </h6>
+                                <div class="snippet m-0">
+                                    <span><i class="fa fa-eye"></i></span> <span>179</span>
+                                </div>
+                                <div class="snippet">
+                                    <a href="" class="fav-codelab"><i class="fa fa-heart"></i></a>
+                                    <span>0</span>
+                                </div>
+                                <div class="snippet">
+                                    <a href="https://www.youtube.com/watch?v=BgWrA145uYw"><i class="fa fa-youtube-play"></i>
+                                    </a>
+                                    <span>0</span>
+                                </div>
+                            </div>
+                        </div>
+
+
+                        <div class="col-md-3 mb-2" data-filter="MODAL BOX">
+                            <div class="snippet-box product bg-primary p-2 text-center">
+                                <a href="./explanation/tab.html" class="snippet-view" data-id="50" target="_blank">
+                                    <img src="images/pure-css-modal-box.png" alt="" />
+                                </a>
+
+                                <h6 class="text-center"><a href="./explanation/ags.html" target="_blank">Modal</a>
+                                </h6>
+                                <div class="snippet m-0">
+                                    <span><i class="fa fa-eye"></i></span> <span>179</span>
+                                </div>
+                                <div class="snippet">
+                                    <a href="" class="fav-codelab"><i class="fa fa-heart"></i></a>
+                                    <span>0</span>
+                                </div>
+                                <div class="snippet">
+                                    <a href=""><i class="fa fa-youtube-play"></i>
+                                    </a>
+                                    <span>0</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <nav aria-label="..." class="bg-secondary d-flex justify-content-center mt-2">
+                    <ul class="pagination">
+                        <li class="page-item">
+                            <a class="page-link prev">&laquo;</a>
+                        </li>
+                        <li class="page-item">
+                            <a class="page-link page-no active" href="#"></a>
+                        </li>
+                        <li class="page-item">
+                            <a class="page-link next" href="#">&raquo;</a>
+                        </li>
+                    </ul>
+                </nav>
+            </article>
+
+        </div>
+    </div>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <div class="container p-4 mt-4" style="display: flex; flex-direction: column;">
+            <section class="mb-4">
+                <!-- Facebook -->
+                <a class="btn btn-outline-light btn-floating" href="#!" role="button"><i class="fa fa-facebook"
+                        aria-hidden="true"></i>
+                </a>
+
+                <!-- Twitter -->
+                <a class="btn btn-outline-light btn-floating " href="#!" role="button"><i class="fa fa-twitter"></i></a>
+
+                <!-- Google -->
+                <a class="btn btn-outline-light btn-floating " href="#!" role="button"><i class="fa fa-google"></i></a>
+
+                <!-- Instagram -->
+                <a class="btn btn-outline-light btn-floating" href="#!" role="button"><i
+                        class="fa fa-instagram"></i></a>
+
+                <!-- Linkedin -->
+                <a class="btn btn-outline-light btn-floating" href="#!" role="button"><i class="fa fa-linkedin"
+                        aria-hidden="true"></i>
+                </a>
+
+                <!-- Github -->
+                <a class="btn btn-outline-light btn-floating" href="#!" role="button"><i class="fa fa-github"
+                        aria-hidden="true"></i>
+                </a>
+            </section>
+
+            <section class="text">
+                <div class="text-center text-white">
+                    || © 2023 Copyright :
+                    <a class="text-white h5" href="https://mdbootstrap.com/">999moneysave</a> ||
+                </div>
+
+            </section>
+        </div>
+
+
+    </footer>
+
+    <!-- FOOTER End-->
+    <script src="paginationScript.js"></script>
+
+    <script>
+        const liItem = document.querySelectorAll('.side-menu li');
+        console.log(liItem);
+        const imageItem = document.querySelectorAll('.gallery-items .col-md-3');
+        console.log(imageItem);
+
+        liItem.forEach(li => {
+            li.onclick = function () {
+                //active class will be added and removed when click on next
+                liItem.forEach(li => {
+                    /* this will remove the class name active applied using li.className = "active"; below so that previous background color can be removed */
+                    li.className = "";
+                })
+                //this will add the class name active and make the background green
+                li.className = "active";
+
+
+                //filter
+                // to get li text on which we will click to display the images
+                value = li.textContent.toLocaleLowerCase();
+                console.log(value);
+                imageItem.forEach(imgBox => {
+                    imgBox.style.display = "none";
+                    // console.log(imgBox.getAttribute('data-filter').toLocaleLowerCase());
+
+                    if (imgBox.getAttribute('data-filter').toLocaleLowerCase() == value || value == "all") {
+                        imgBox.style.display = "block";
+
+                        <!--alert("matched")-->
+
+                    }
+                })
+            }
+
+        });
+
+
+    </script>
+
+
+
+    <script>
+        function search() {
+
+            // To show all the images as sooon as the item is searched, we have showed all the images
+            // so that the searched items can be seen on the current page
+            const galleryItems = document.querySelector(".gallery-items").children;
+            const maxItem = 30;
+            let index = 1;
+            for (let i = 0; i < galleryItems.length; i++) {
+                galleryItems[i].classList.remove("show");
+                galleryItems[i].classList.add("hide");
+
+                if (i >= (index * maxItem) - maxItem && i < index * maxItem) {
+                    // if i greater than and equal to (index*maxItem)-maxItem;
+                    // means  (1*12)-12=0  &&  1 < (1*12)=12
+                    galleryItems[i].classList.remove("hide");
+                    galleryItems[i].classList.add("show");
+                }
+                page.innerHTML = index;
+            }
+
+
+
+            // To reload the window as soon as text it removed from the input box because it shows
+            // the searched items and we need to reload the window to show only 12 items
+
+            let filter = document.getElementById('find').value.toUpperCase();
+            // !filter means nothing inside the filter
+
+            if (!filter) {
+                window.location.href = "https://codelab.999moneysave.com/";
+            }
+
+            /* setTimeout(function () {
+             if (!filter) {
+
+            < !--window.location.reload(1);
+          }
+             }, 10); */
+
+            //  To search the image box
+
+            let item = document.querySelectorAll('.product');
+            // console.log(item);
+
+            let caption = document.getElementsByTagName('h6');
+            // console.log(caption);
+
+            for (var i = 0; i <= caption.length; i++) {
+                let a = item[i].getElementsByTagName('h6')[0];
+                let value = a.innerHTML || a.innerText || a.textContent;
+
+                if (value.toUpperCase().indexOf(filter) > -1) {
+
+                    item[i].style.display = "";
+                } else {
+                    item[i].style.display = "none";
+
+                }
+            }
+
+        }
+
+    </script>
+
+    <script>
+        function mainPage() {
+
+            window.location.href = "https://codelab.999moneysave.com/"
+        }
+
+    </script>
+
+
+    </body>
+
+    </html>

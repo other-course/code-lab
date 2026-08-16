@@ -1,0 +1,36 @@
+.container .navbar ul li a:is(:link, :active, :visited).active {
+	background-color: dodgerblue;
+	color: white;
+	width: 2em;
+	height: 2em;
+	line-height: 2em;
+}
+
+
+
+p {
+	text-align: justify;
+	text-align-last: center;
+}
+
+.container .navbar{
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	background-color: bisque;
+}
+
+.container .navbar ul {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	margin: 0;
+	padding: 0;
+}
+
+.container .navbar ul li{
+	list-style: none;
+	cursor: pointer;
+	margin-left: 20px;
+
+}

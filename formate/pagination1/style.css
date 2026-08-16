@@ -1,0 +1,188 @@
+
+body {
+    font-family: Arial;
+}
+.border{
+    width: 100%;
+    outline:5px double #C4D000;
+    /* height: 2px; */
+
+}
+
+/* Style the tab */
+.tab {
+    overflow: hidden;
+    background-color: #e1dede;
+    padding: 5px;
+}
+
+/* Style the buttons inside the tab */
+.tab button {
+    outline: none;
+    cursor: pointer;
+    padding: 5px 10px;
+    transition: 0.3s;
+    font-size: 17px;
+    box-sizing: border-box;
+
+}
+
+/* Change background color of buttons on hover */
+.tab button:hover {
+    background: linear-gradient(45deg, blue, yellow, pink);
+    outline: none;
+    -webkit-box-shadow: inset 0px 0px 5px #c1c1c1;
+    -moz-box-shadow: inset 0px 0px 5px #c1c1c1;
+    box-shadow: inset 0px 0px 5px #c1c1c1;
+}
+
+
+/* Create an active/current tablink class */
+.tab button.active {
+    background-color: #ccc;
+}
+
+.tabcontent1,
+.tabcontent2 {
+    display: none;
+    padding: 6px 12px;
+    border: 1px solid #ccc;
+    border-top: none;
+    height: auto;
+}
+
+#copy_text,
+#copy_text1,
+#copy_text2 {
+    /* background-color: red; */
+    position: fixed;
+    right: 24px;
+    top: 90px;
+    padding: 5px 10px;
+    cursor: pointer;
+    border-top: 2px inset red;
+    font-weight: 900;
+    box-sizing: border-box;
+
+}
+   .code_wrapper {
+            overflow: auto;
+            display: flex;
+            align-items: center;
+            justify-content:flex-start;
+            background-color: rgb(5, 6, 6);
+            color: white;
+            font-size: 20px; 
+            padding: 10px 20px;
+        }
+
+
+#btn2,
+#btn1,
+#btn3, #btn4, #btn5{
+    border: 2px double greenyellow;
+
+}
+
+@media screen and (max-width:510px) {
+
+#btn2,
+#btn1,
+#btn3, #btn4, #btn5{
+    font-size: 15px;
+    padding: 5px;
+}
+}
+
+
+@media screen and (max-width:362px) {
+
+#btn2,
+#btn1,
+#btn3, #btn4, #btn5{
+    font-size: 14px;
+    padding: 5px;
+}
+
+
+}
+
+
+
+
+#copy_text, #copy_text1, #copy_text2 {
+    top: 72px;
+
+}
+
+
+
+/* popup styling */
+
+.popup {
+    position: absolute;
+    left: 50%;
+    top: 60px;
+    /* background-color: rgb(145, 68, 68); */
+    /* padding:0 10px; */
+    border-radius: 30px;
+    color: rgb(17, 16, 16);
+    /* z-index: 99; */
+    font-size: 20px;
+    /* to center the text */
+    transform: translate(-50%, -20px);
+    /* to make it hidden */
+    opacity: 0;
+    /* kis condition ke andar iss popup ko target karna hai , here none means we can't click and auto means we can click on it*/
+    pointer-events: none;
+}
+
+/* to create overflow when data is more in html, css & js */
+#cw,
+#cw1,
+#cw2 {
+    overflow: auto;
+    max-height: calc(100vh - 180px);
+}
+
+.popup.active {
+    animation: popup 1s ease-in-out;
+
+
+}
+
+@keyframes popup {
+    0% {
+        opacity: 0;
+        pointer-events: none;
+        transform: translate(-50%, -20px);
+
+    }
+
+    40% {
+        opacity: 1;
+        pointer-events: auto;
+        transform: translate(-50%, 0px);
+
+    }
+
+    80% {
+        opacity: 1;
+        pointer-events: auto;
+        transform: translate(-50%, 0px);
+
+    }
+
+    100% {
+        opacity: 0;
+        pointer-events: none;
+        transform: translate(-50%, -20px);
+
+    }
+
+
+}
+
+h5 {
+    text-shadow: 2px 2px 2px rgb(180, 56, 56);
+}

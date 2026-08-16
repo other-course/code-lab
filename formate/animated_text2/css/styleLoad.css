@@ -1,0 +1,80 @@
+
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+.main {
+	background-color: blue;
+	width: 100px;
+	margin: 100px auto;
+
+}
+
+.text-container {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+
+
+.static-txt {
+	font-size: 15px;
+	color: black;
+}
+
+.dynamic-txt {
+	margin-left: 5px;
+	background-color: blue;
+	font-size: 10px;
+	height: 20px;
+	line-height: 20px;
+	overflow: hidden;
+
+
+
+}
+
+.dynamic-txt li {
+	list-style: none;
+	color: rgb(230, 39, 74);
+	position: relative;
+	top: 0;
+	animation: toptext 12s steps(3) infinite;
+
+}
+
+@keyframes toptext {
+	100% {
+		top: -60px;
+	}
+}
+
+.dynamic-txt li span {
+	position: relative;
+
+}
+
+.dynamic-txt li span::after {
+	content: "";
+	border-left: 1px solid red;
+	height: 100%;
+	width: 100%;
+	position: absolute;
+	left: 0;
+	top: 0;
+	animation: hide 4s steps(20) infinite;
+	background-color: blue;
+
+}
+
+@keyframes hide {
+	100% {
+		left: 100%;
+		margin: 0 0 0 2px;
+		/*  to cover the text length */
+	}
+}
+

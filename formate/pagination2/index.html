@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Gallery Pagination </title>
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link rel="stylesheet" type="text/css" href="style.css">
+</head>
+
+<body>
+	<main>
+		<h1>Pagination with Vanilla JavaScript</h1>
+		<ul id="paginated-list" data-current-page="1" aria-live="polite">
+			<li>Item 1</li>
+			<li>Item 2</li>
+			<li>Item 3</li>
+			<li>Item 4</li>
+			<li>Item 5</li>
+			<li>Item 6</li>
+			<li>Item 7</li>
+			<li>Item 8</li>
+			<li>Item 9</li>
+			<li>Item 10</li>
+		</ul>
+		<nav class="pagination-container">
+			<button class="pagination-button" id="prev-button" aria-label="Previous page" title="Previous page">
+				&lt;
+			</button>
+
+			<div id="pagination-numbers">
+
+			</div>
+
+			<button class="pagination-button" id="next-button" aria-label="Next page" title="Next page">
+				&gt;
+			</button>
+		</nav>
+	</main>
+	<script src="script.js"></script>
+
+</body>
+
+</html>

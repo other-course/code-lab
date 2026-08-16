@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>result</title>
+  <!-- bootstrap link -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+  <!-- css file link starts-->
+    <link rel="stylesheet" href="css/load.css">
+    <!-- font-awesome link -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+
+<body>
+  <!-- html file will load dynamically-->
+
+  <div class="html1"></div>
+
+  <!-- js file link -->
+
+  <script src="js_code/scriptLoad.js"></script>
+
+  <!-- To load the html, css and js dynamically, here is the js code -->
+  <script>
+    const htmlLoad = document.querySelector('.html1');
+    fetch('html1.html').then(res => res.text()).then(data => {
+      htmlLoad.innerHTML = data
+    })
+
+  </script>
+</body>
+
+</html>

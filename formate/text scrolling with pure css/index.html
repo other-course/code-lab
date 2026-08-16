@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="border"></div>
+    <div class="tab">
+        <button id="btn1" onclick="myFunction()">HTML</button>
+        <button id="btn2" onclick="myFunction2()">CSS</button>
+        <button id="btn3" onclick="myFunction3()">JavaScript</button>
+        <button id="btn4" onclick="myFunction4()">Result</button>
+        <button id="btn5" ><span style="color: red;">&#8617;</span> Code-Lab</button>
+    </div>
+
+    <div id="tab1" class="tabcontent1">
+        <h3>HTML</h3>
+        <div class="code_wrapper" onclick="copy('cw2')">
+            <!-- html part will dynamically come -->
+            <div>
+                <xmp class="html1" id="cw2"></xmp>
+            </div>
+            <div class="popup">
+                <h5>Copied !!!<sup>&#10084;</sup></h5>
+            </div>
+            <button id="copy_text" onclick="copy('cw2')">Copy the text</button>
+        </div>
+
+    </div>
+
+    <div id="tab2" class="tabcontent1">
+        <h3>CSS</h3>
+        <div class="code_wrapper" onclick="copy('cw1')">
+            <!-- the id="cw1" was removed from div added to xmp because when coping the text xmp was also displaying -->
+            <div>
+                <xmp class="css1" id="cw1"></xmp>
+            </div>
+            <div class="popup">
+                <h5>Copied !!! <sup>&#10084;</sup></h5>
+
+            </div>
+
+        </div>
+        <button id="copy_text1" onclick="copy('cw1')">Copy the text</button>
+    </div>
+
+    <div id="tab3" class="tabcontent2">
+        <h3>JavaScript</h3>
+        <div class="code_wrapper" onclick="copy('cw')">
+            <div>
+                <xmp class="js1" id="cw"></xmp>
+            </div>
+            <div class="popup">
+                <h5>Copied !!! <sup>&#10084;</sup></h5>
+            </div>
+
+        </div>
+        <button id="copy_text2" onclick="copy('cw')">Copy the text</button>
+    </div>
+
+
+    <div id="tab4" class="tabcontent2">
+        <h3>Result</h3>
+
+        <iframe src="result.html" frameborder="0" width="100%" height="570px"></iframe>
+
+    </div>
+
+
+    <div class="border"></div>
+    <script>
+
+        // As soon as the window load, myFunction will execute
+        window.addEventListener("load", myFunction);
+        var tab1 = document.getElementById("tab1");
+        var tab2 = document.getElementById("tab2");
+        var tab3 = document.getElementById("tab3");
+        var tab4 = document.getElementById("tab4");
+
+        function myFunction() {
+            tab1.style.display = "block";
+            tab2.style.display = "none";
+            tab3.style.display = "none";
+            tab4.style.display = "none";
+            document.getElementById('btn1').style.borderTopColor = "red";
+            document.getElementById('btn2').style.border = "";
+            document.getElementById('btn3').style.border = "";
+            document.getElementById('btn4').style.border = "";
+            document.getElementById('btn5').style.border = "";
+
+        }
+
+
+        function myFunction2() {
+            tab1.style.display = "none";
+            tab2.style.display = "block";
+            tab3.style.display = "none";
+            tab4.style.display = "none";
+
+
+            document.getElementById('btn2').style.borderTopColor = "red";
+            document.getElementById('btn1').style.border = "";
+            document.getElementById('btn3').style.border = "";
+            document.getElementById('btn4').style.border = "";
+            document.getElementById('btn5').style.border = "";
+
+
+        }
+
+        function myFunction3() {
+            tab1.style.display = "none";
+            tab2.style.display = "none";
+            tab3.style.display = "block";
+            tab4.style.display = "none";
+
+            document.getElementById('btn3').style.borderTopColor = "red";
+            document.getElementById('btn2').style.border = "";
+            document.getElementById('btn1').style.border = "";
+            document.getElementById('btn4').style.border = "";
+            document.getElementById('btn5').style.border = "";
+
+
+
+        }
+
+
+        function myFunction4() {
+            tab1.style.display = "none";
+            tab2.style.display = "none";
+            tab3.style.display = "none";
+            tab4.style.display = "block";
+
+            document.getElementById('btn4').style.borderTopColor = "red";
+            document.getElementById('btn2').style.border = "";
+            document.getElementById('btn1').style.border = "";
+            document.getElementById('btn3').style.border = "";
+            document.getElementById('btn5').style.border = "";
+
+
+
+        }
+
+        // function selectText() {
+        //     let input = document.getElementsByTagName("p");
+        //     for (i = 0; i < input.length; i++) {
+        //         input[i].style.backgroundColor = 'red';
+
+        //     }
+
+        // }
+
+        // js for selecting and coping the text
+
+        let text = document.querySelectorAll('.code_wrapper')[0];
+        console.log(text);
+        let targetButton = document.getElementById('copy_text');
+
+        let popup = document.querySelectorAll('.popup')[0];
+        console.log(popup);
+        text.addEventListener("click", () => {
+            popup.classList.add('active');
+            // copyToClipboard();
+        });
+
+        targetButton.addEventListener("click", () => {
+            popup.classList.add('active');
+        })
+
+        popup.addEventListener('animationend', () => {
+            popup.classList.remove('active');
+
+        });
+
+        // function copyToClipboard(){
+        //     const textarea = document.createElement('textarea');
+        //     textarea.setAttribute('readonly', '');
+        //     textarea.style.position='absolute';
+        //     textarea.value= text.innerText;
+        //     document.body.appendChild(textarea);
+        //     textarea.select();  // to select the textarea
+        //     document.execCommand('copy');  // to copy the textarea
+        //     document.body.removeChild(textarea); // to hide because it was displaying below the body
+
+        // }
+
+
+
+
+        // for second tab
+
+        let text1 = document.querySelectorAll('.code_wrapper')[2];
+        let targetButton2 = document.getElementById('copy_text2');
+        let popup1 = document.querySelectorAll('.popup')[2];
+        console.log(popup);
+        text1.addEventListener("click", () => {
+            popup1.classList.add('active');
+            // copyToClipboard2();
+        });
+
+        targetButton2.addEventListener("click", () => {
+            popup1.classList.add('active');
+        })
+
+
+        popup1.addEventListener('animationend', () => {
+            popup1.classList.remove('active');
+
+        });
+
+        // for third tab
+
+        let text2 = document.querySelectorAll('.code_wrapper')[1];
+        console.log(text);
+        let targetButton1 = document.getElementById('copy_text1');
+
+        let popup2 = document.querySelectorAll('.popup')[1];
+        console.log(popup);
+        text2.addEventListener("click", () => {
+            popup2.classList.add('active');
+            // copyToClipboard3();
+        });
+
+        targetButton1.addEventListener("click", () => {
+            popup2.classList.add('active');
+            // copyToClipboard3();
+        });
+
+        popup2.addEventListener('animationend', () => {
+            popup2.classList.remove('active');
+
+        });
+
+        // for 4th tab
+
+        let text4 = document.querySelectorAll('.code_wrapper')[3];
+        console.log(text);
+        let targetButton4 = document.getElementById('copy_text3');
+
+        let popup4 = document.querySelectorAll('.popup')[3];
+        console.log(popup);
+        text4.addEventListener("click", () => {
+            popup2.classList.add('active');
+            // copyToClipboard3();
+        });
+
+        targetButton4.addEventListener("click", () => {
+            popup4.classList.add('active');
+            // copyToClipboard3();
+        });
+
+        popup4.addEventListener('animationend', () => {
+            popup4.classList.remove('active');
+
+        });
+
+        function copy(copyId) {
+            let InputElement = document.createElement("textarea");
+            // let InputElement = document.createElement("input"); It will create input area in which our text will be stored, we should use it for paragaraph, it is better to use textarea so that code can display as it is
+            InputElement.type = "text";
+            let copyText = document.getElementById(copyId).innerHTML;
+            InputElement.value = copyText;
+            document.body.appendChild(InputElement);
+            InputElement.select();
+            document.execCommand('copy');
+            document.body.removeChild(InputElement);
+
+        }
+    </script>
+    <!-- To load the html, css and js dynamically, here is the js code -->
+    <script>
+        const htmlLoad = document.querySelector('.html1')
+        fetch('htmlInCode.html').then(res => res.text()).then(data => {
+            htmlLoad.innerHTML = data
+        })
+
+        // css file will be fetch or taken from the path and put inside the class css1
+
+        const cssLoad = document.querySelector('.css1')
+        fetch('css/style.css').then(res => res.text()).then(data => {
+            cssLoad.innerHTML = data
+        })
+
+        const jsLoad = document.querySelector('.js1')
+        fetch('js_code/scriptLoad.js').then(res => res.text()).then(data => {
+            jsLoad.innerHTML = data
+        })
+
+        // To redirct to the home page on button click on button 5
+        document.getElementById('btn5').addEventListener("click", ()=>{
+            window.location.href = 'https://codelab.999moneysave.com/'
+
+        })
+
+    </script>
+
+
+</body>
+
+</html>

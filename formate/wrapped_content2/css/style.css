@@ -1,0 +1,52 @@
+.images {
+    display: grid;
+    width: 100%;
+    min-height: 40px;
+    background-color: rgb(216, 207, 225);
+    grid-template-columns: repeat(5, 1fr);
+    /* grid-template-columns: repeat(auto-fit, minmax(100px, 1fr)); */
+    grid-template-rows: 100px;
+    column-gap: 20px;
+    place-items: center;
+
+}
+
+.images .img {
+    max-width: 100%;
+    height: auto;
+    text-align: center;
+}
+
+@media screen and (max-width:700px) {
+    .images {
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-rows: 100px 100px;
+    }
+
+    /* To keep the wrapped items in center box because we have taken both 4 and 5 in second column and margin-top
+        used to put 5 in center because it will go to third row when we write grid-column-start:2 ; in both 4 and 5;
+        justify-self: left; to align them on left */
+
+
+
+
+    .image4 {
+        grid-column-start: 1;
+        justify-self: right;
+    }
+
+    .image5 {
+        grid-column-start: 3;
+        justify-self: left;
+
+    }
+}
+
+@media screen and (max-width:382px) {
+    .images {
+        /* display: flex; */
+        /* flex-direction: column; */
+        /* row-gap: 20px; */
+    }
+
+}

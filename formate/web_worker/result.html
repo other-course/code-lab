@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>web/service worker Implementation</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/modernizr/2.8.3/modernizr.min.js"></script>
+
+</head>
+
+<body>
+
+    <p>Modernizr.webworders will check if the browser is compatible with web worker, it will compatible with the latest
+        browser if using and that time no need to use the modernizr.min.js script under the head tag</p>
+
+
+    <button onclick="bigLoop()">More data</button>
+    <button class="less_data">Less data</button>
+
+    <script>
+        function bigLoop() {
+            if (Modernizr.webworkers) {
+                var worker = new Worker('web_file.js');
+                worker.onmessage = function (event) {
+                    alert("completed " + event.data + " iterations")
+                }
+
+
+            }
+            else {
+                alert("web worker not supported")
+            }
+        };
+
+
+        document.querySelector(".less_data").addEventListener('click', () => {
+            this.alert("loaded");
+
+        });
+    </script>
+
+
+</body>
+
+</html>

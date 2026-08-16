@@ -1,0 +1,21 @@
+
+		.navbar ul li a.active {
+			background-color: aqua;
+		}
+
+		body {
+			background-color: aliceblue;
+		}
+
+    .navbar ul{
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      list-style: none;
+      font-weight: 900;
+    }
+
+
+    .navbar ul li a{
+      text-decoration: none;
+    }

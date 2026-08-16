@@ -1,0 +1,155 @@
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            text-align: center;
+        }
+
+        html {
+            font-size: 62.3%;
+        }
+
+
+        h1 {
+            font-size: 4vw;
+            width: 100%;
+            color: black;
+            background-color: blue;
+            text-align: center;
+            padding: 5px 0;
+            font-family: "Josefin Sans", sans-serif;
+
+        }
+
+        nav ul {
+            display: flex;
+            align-items: center;
+
+        }
+
+        nav ul li {
+            padding: 1.5rem;
+            list-style: none;
+            font-size: 2rem;
+
+        }
+
+
+        nav ul li i {
+            color: red;
+
+        }
+
+        ul .logo {
+            flex: 2;
+            background-color: #cc379f;
+
+
+        }
+
+        .logo li img {
+            border-radius: 10px;
+            width: 100%;
+            height: auto;
+            cursor: pointer;
+
+        }
+
+
+        ul .icon {
+            flex: 2;
+            justify-content: flex-end;
+            background-color: #5bf780;
+            cursor: pointer;
+            padding: 1.5rem;
+
+
+        }
+
+        ul .menu {
+            flex: 8;
+            justify-content: space-between;
+            background-color: beige;
+            padding: 1.5rem;
+        }
+
+
+        .parent {
+            width: 400px;
+            height: 400px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+        }
+
+        .child {
+            width: 200px;
+            height: 200px;
+            border: 1px solid rgb(18, 218, 164);
+        }
+
+        #toggle:checked~.menu {
+            /* transform: translateX(0); */
+            transform: translateY(0);
+
+        }
+
+        #toggle {
+            display: none;
+        }
+
+        .toggle-icon {
+            display: none;
+        }
+
+        .fa-bars {
+            font-size: 25px;
+            cursor: pointer;
+        }
+
+        @media screen and (max-width:550px) {
+            .logo li img {
+                width: 48px;
+                height: 48px;
+            }
+
+            ul .menu {
+                flex-direction: column;
+                position: absolute;
+                top: 122px;
+                width: 100%;
+                /* transform: translateX(100%); */
+                transform: translateY(-200%);
+                transition: all 0.25s linear;
+            }
+
+            ul .icon {
+                display: none;
+            }
+
+            .toggle-icon {
+                font-size: 25px;
+                cursor: pointer;
+                display: block;
+                position: absolute;
+                padding: 0 1.5rem;
+                right: 0;
+
+            }
+
+            h1 {
+
+                height: 40px;
+                line-height: 40px;
+                font-size: 20px;
+                padding:0;
+            }
+
+
+
+
+
+            }
+    

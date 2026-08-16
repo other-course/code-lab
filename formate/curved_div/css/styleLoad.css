@@ -1,0 +1,40 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* background-color: aqua; */
+}
+
+section{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    height: 400px;
+    width: 100%;
+    background-color:antiquewhite ;
+    box-shadow: 0 25px 30px lightblue;
+    display: flex;
+}
+
+.content{
+    width: calc(50% - 50px);
+    height: 100%;
+    background-color:rgb(135, 10, 10);
+    padding: 30px 50px;
+    font-family: sans-serif;
+    color: white;
+}
+
+.imageBox{
+    width: calc(50% + 50px);;
+    height: 100%;
+    background-color:white;
+    border-left: 100px solid rgb(135, 10, 10);
+    border-bottom: 400px solid transparent;
+    background-image: url(web_developing.gif);
+    /* background-position:-100px -150px; */
+    background-size:100% 400px;
+    background-repeat: no-repeat;
+    /* we will take 100% width and 400px div height */
+}

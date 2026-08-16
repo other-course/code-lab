@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>result</title>
+  <!-- css file link starts-->
+    <link rel="stylesheet" href="css/load.css">
+</head>
+
+<body>
+  <!-- html file will load dynamically-->
+
+  <div class="html1"></div>
+
+  <!-- js file link -->
+
+  <script src="js_code/scriptLoad.js"></script>
+
+  <!-- To load the html, css and js dynamically, here is the js code -->
+  <script>
+    const htmlLoad = document.querySelector('.html1');
+    fetch('html1.html').then(res => res.text()).then(data => {
+      htmlLoad.innerHTML = data
+    })
+
+  </script>
+</body>
+
+</html>

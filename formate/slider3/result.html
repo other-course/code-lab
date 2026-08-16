@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+	<title>custom slider or carasoul</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link rel="stylesheet" type="text/css" href="css/style.css">
+	<link rel="stylesheet" href="css/reset.css">
+</head>
+
+<body>
+	<!-- steps -->
+	<!-- 1. First we will create main tag and reset it and then we will take box shadow and then margin auto to keep it in center.
+	2. Inside main we will take img tag as much as we want and give class slide to target and then take images from https://picsum.photos/
+	that will help to assign different id and different width and height, we can change the width and heigh here 1000 is width and 500 is height in px, id/237 is id, as soon as we change the id the image will change automatically
+
+	step 3
+ we have taken position relative in main and absolute in child so that all the images come under the shadow one after anoter
+
+ step 4
+ 	 here slide means image and index means keys like 0,1 etc, forEach will move the slide left by 100% so first one will be as it is and second one will move 100% left and third one will move 200% and so on, and these images will appear one after onother horizontally and overflow so to hide overflow, we will use overflow hidden in main div. we can see the left postion of each image under inspectore like style = "left:0%", style = "left:100%" etc.
+ -->
+
+
+
+	<main>
+		<img src="https://picsum.photos/id/237/1000/500" class="slide" alt="">
+		<img src="https://picsum.photos/id/238/1000/500" class="slide" alt="">
+		<img src="https://picsum.photos/id/239/1000/500" class="slide" alt="">
+		<img src="https://picsum.photos/id/240/1000/500" class="slide" alt="">
+		<img src="https://picsum.photos/id/241/1000/500" class="slide" alt="">
+
+	</main>
+	<div class="nav">
+		<button onclick="goPrev()" class="pre">
+			Prev
+		</button>
+		<button onclick="goNext()" class="next">
+			Next
+		</button>
+	</div>
+
+	<script>
+		const slides = document.querySelectorAll(".slide");
+		console.log(slides);
+		var counter = 0;
+		// here slide means image and index means keys like 0,1 etc, forEach will move the slide left by 100% so first one will be as it is and second one will move 100% left and third one will move 200% and so on, and these images will appear one after onother horizontally and overflow so to hide overflow, we will use overflow hidden in main div. we can see the left postion of each image under inspectore like style = "left:0%", style = "left:100%" etc.
+		slides.forEach((slide, index) => {
+			// slide.style.left = `${index * 100}%`;
+			slide.style.top = `${index * 100}%`;
+		})
+
+		// on clking the next button counter will increase and decrease on cliking prev and then call slideImages
+
+		function goNext() {
+			// counter++;
+			slideImages();
+			// next pe click karne pe counter increase karne ke liye ya next image ko dikhane ke liye  counter + 1 liya gya aur agar counter jo ke counter=0 hai yani current image,  last image hai {(counter === slides.length - 1)} to counter 0 yani pahle image pe cheale jaye
+			counter = (counter === slides.length - 1) ? 0 : counter + 1;
+			console.log(counter);
+
+
+		}
+
+		// slides.length - 1 means last image , counter === 0 means agar current image hai to last image pe chale jaye warna previous image dikhe
+
+		function goPrev() {
+			// counter--;
+			slideImages();
+			counter = (counter === 0) ? slides.length - 1 : counter - 1;
+
+		}
+
+		const slideImages = () => {
+			slides.forEach(
+				(slide) => {
+					// slide.style.transform = `translateX(-${counter * 100}%)`; to slide horizontally we will take X and left
+					slide.style.transform = `translateY(-${counter * 100}%)`;
+
+				})
+		}
+
+		// if (counter === 0) {
+		// 	document.querySelector('.pre').style.backgroundColor = "green";
+		// } else {
+		// 	document.querySelector('.pre').style.backgroundColor = "red";
+
+		// }
+
+
+	</script>
+	<!--
+	<script>
+		const htmlLoad = document.querySelector('body');
+		fetch('htmlInCode.html').then(res => res.text()).then(data => {
+			htmlLoad.innerHTML = data
+		})
+
+	</script>
+
+	<script src="js_code/scriptLoad.js"></script> -->
+</body>
+
+</html>

@@ -1,0 +1,74 @@
+.snippet-box {
+    padding: 10px;
+    margin-bottom: 30px;
+    border-radius: 5px;
+    background-color: #f5f5f5;
+}
+
+.product {
+    background-color: rgb(185, 222, 222);
+}
+
+h4 {
+    text-align: center;
+}
+
+.snippet-box .snippet-view {
+    background-color: #fff;
+    /*height: 150px;*/
+    width: 100%;
+    margin: 0 0 10px;
+    border-radius: 5px;
+    display: block;
+    /*object-fit: cover;*/
+    transition: all 0.3s ease;
+}
+
+.snippet-box .snippet-view:hover {
+    box-shadow: 0 0 5px #999;
+}
+
+.snippet-box .snippet-view img {
+    width: 100%;
+}
+
+.snippet-box .snippet-title {
+    font-size: 15px;
+    text-transform: capitalize;
+    margin: 0 0 3px;
+}
+
+.snippet-box .snippet-title a {
+    color: #E0214B;
+    transition: all 0.3s ease;
+}
+
+.snippet-box .snippet-title a:hover {
+    color: #0775C0;
+}
+
+.snippet-box .snippet-like,
+.snippet-box .snippet-views,
+.snippet-box .snippet-video {
+    color: #555;
+    font-size: 14px;
+    margin: 0 5px 0 0;
+    display: inline-block;
+}
+
+.snippet-box .snippet-video {
+    font-size: 16px;
+}
+
+.snippet-box .snippet-like a,
+.snippet-box .snippet-video a {
+    color: #555;
+}
+
+.snippet-box .snippet-like a.active,
+.snippet-box .snippet-video a:hover {
+    color: #E0214B;
+}
+
+/*codelab page css END*/
+

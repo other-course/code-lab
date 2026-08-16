@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+	<title>custom slider or carasoul</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<!-- <link rel="stylesheet" type="text/css" href="css/style.css"> -->
+	<!-- <link rel="stylesheet" href="css/reset.css"> -->
+	<style>
+		/* Points to remember to make it
+		1. put all the images horizontally using flex
+		2. put scroll-x auto to put all the images in a container and create scroll bar
+
+		3. use  scroll-snap-type: x mandatory;  in parent and scroll-snap-align: start; in image or child
+		4. hide scroll bar 5. create fiels and click */
+		body {
+			background-color: #4a7198;
+		}
+
+		.container {
+			padding: 2rem;
+		}
+
+		.slider-wrapper {
+			position: relative;
+			max-width: 700px;
+			margin: 0 auto;
+			overflow: hidden;
+		}
+
+		.slider {
+			position: relative;
+			display: flex;
+			/* flex-direction: column; we need to use it to scroll vertically */
+			aspect-ratio: 16 / 9;
+			/* overflow-x: auto; */
+			/* it will bring all the images inside and container and create scroll at the bottom */
+			scroll-snap-type: x mandatory;
+			scroll-behavior: smooth;
+			box-shadow: 0 1.5rem 3rem -0.75rem hsla(0, 0%, 0%, 0.25);
+			border-radius: 0.5rem;
+			-ms-overflow-style: none;
+			/* Hide scrollbar IE and Edge */
+			scrollbar-width: none;
+			/* Hide scrollbar Firefox */
+			animation: slideLeft 20s linear infinite;
+		}
+/*
+		.slider:hover, .slider-nav a:hover{
+
+			animation-play-state: paused;
+
+		} */
+
+		.slider img {
+			/* flex: 1 0 100%; */
+			scroll-snap-align: start;
+			object-fit: cover;
+			flex-grow: 1;
+			flex-shrink: 0;
+			flex-basis: 100%;
+
+		}
+
+		/* Hide scrollbar for Chrome, Safari and Opera */
+		.slider::-webkit-scrollbar {
+			display: none;
+		}
+
+
+
+		.slider-nav {
+			display: flex;
+			column-gap: 1rem;
+			position: absolute;
+			/* bottom: 1.25rem; */
+			left: 50%;
+			transform: translateX(-50%);
+			/* z-index: 1; */
+			margin-top: -30px;
+		}
+
+		.slider-nav a {
+			width: 0.5rem;
+			height: 0.5rem;
+			border-radius: 50%;
+			opacity: 0.75;
+			transition: opacity ease 250ms;
+			border: 3px solid red;
+
+
+		}
+
+		.slider-nav a:hover {
+			opacity: 1;
+			background-color: greenyellow;
+
+		}
+
+		@keyframes slideLeft {
+			0% {
+				left: 0px;
+			}
+
+			20% {
+				left: 0px;
+			}
+
+			25% {
+				left: -100%;
+			}
+
+			45% {
+				left: -100%;
+			}
+
+			50% {
+				left: -200%;
+			}
+
+			70% {
+				left: -200%;
+
+			}
+
+			75% {
+				left: -300%;
+			}
+
+			95% {
+				left: -300%;
+
+			}
+
+			100% {
+				left: -400%;
+			}
+
+
+		}
+/*
+		@media screen and (max-width:700px) {
+
+			.slider img {
+
+				width: 100%;
+
+			}
+
+		} */
+	</style>
+
+</head>
+
+<body>
+	<section class="container">
+		<div class="slider-wrapper">
+			<div class="slider">
+				<img id="slide-1" src="https://picsum.photos/id/237/700/500" class="slide" alt="">
+				<img id="slide-2" src="https://picsum.photos/id/238/700/500" class="slide" alt="">
+				<img id="slide-3" src="https://picsum.photos/id/239/700/500" class="slide" alt="">
+				<img id="slide-4" src="https://picsum.photos/id/240/700/500" class="slide" alt="">
+				<img id="slide-4" src="https://picsum.photos/id/237/700/500" class="slide" alt="">
+			</div>
+		</div>
+		<div class="slider-nav">
+			<a href="#slide-1"></a>
+			<a href="#slide-2"></a>
+			<a href="#slide-3"></a>
+			<a href="#slide-4"></a>
+		</div>
+	</section>
+
+
+
+</body>
+
+</html>
